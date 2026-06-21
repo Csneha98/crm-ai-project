@@ -1,0 +1,15 @@
+crm-ai-project
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pkl
+data/raw/
+data/processed/
+outputs/plots/
+outputs/profiles/
+outputs/insights/
+outputs/reports/
+.env
+ANTHROPIC_API_KEY
